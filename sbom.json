@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15T16:04:17Z",
+  "generated": "2026-12-17T14:13:53Z",
   "image": "cadcraft",
   "tags": {
     "latest-amd64": {
-      "app_version": "0.21.0",
+      "app_version": "0.22.1",
       "arch": "amd64",
-      "generated": "2026-12-15T16:03:22Z",
+      "generated": "2026-12-17T14:13:08Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
