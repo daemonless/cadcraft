@@ -3,7 +3,7 @@ name: cadcraft
 x-daemonless:
   title: "CADCraft"
   icon: ":material-ruler-square-compass:"
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "Open-source, clean-room AutoCAD-style computer-aided design and drafting in Rust, served as a WebAssembly web app on FreeBSD."
   upstream_url: "https://github.com/storytold/cadcraft"
   web_url: "https://getartcraft.com/apps/cadcraft"
